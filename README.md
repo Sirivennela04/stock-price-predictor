@@ -1,12 +1,12 @@
-# 📈 S&P 500 Stock Price Trend Predictor
+# S&P 500 Stock Price Trend Predictor
 
 An LSTM-based deep learning model that predicts the **next-day closing price trend** (Up/Down) of the S&P 500 index using historical market data and technical indicators.
 
-> 🎓 **University Project** — Built as part of a deep learning coursework to explore time-series classification with recurrent neural networks.
+> **University Project** — Built as part of a deep learning coursework to explore time-series classification with recurrent neural networks.
 
 ---
 
-## 🧠 Project Overview
+## Project Overview
 
 This project applies a **Long Short-Term Memory (LSTM)** neural network to classify the next-day price movement of the S&P 500 index (`^GSPC`) as either **Up** or **Down**, treating it as a binary classification problem.
 
@@ -14,7 +14,7 @@ The model is trained on historical price data (2022–2024) enriched with engine
 
 ---
 
-## 📁 Repository Structure
+## Repository Structure
 
 ```
 stock-price-predictor/
@@ -24,7 +24,7 @@ stock-price-predictor/
 
 ---
 
-## 🔑 Key Features
+## Key Features
 
 - **Data Source:** Real-time S&P 500 data fetched via [Yahoo Finance](https://pypi.org/project/yfinance/) (`yfinance`)
 - **Feature Engineering:** 7 handcrafted features including technical indicators
@@ -35,7 +35,7 @@ stock-price-predictor/
 
 ---
 
-## 📊 Features Used
+## Features Used
 
 | Feature           | Description                                    |
 |-------------------|------------------------------------------------|
@@ -49,7 +49,7 @@ stock-price-predictor/
 
 ---
 
-## 🏗️ Model Architecture
+## Model Architecture
 
 ```
 LSTM(128, return_sequences=True)
@@ -71,7 +71,7 @@ LSTM(128, return_sequences=True)
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 
@@ -82,7 +82,7 @@ LSTM(128, return_sequences=True)
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/<your-username>/stock-price-predictor.git
+   git clone https://github.com/Sirivennela04/stock-price-predictor.git
    cd stock-price-predictor
    ```
 
@@ -96,21 +96,21 @@ LSTM(128, return_sequences=True)
 
 ---
 
-## 📈 Results
+## Results
 
 The notebook produces the following outputs:
 
-- **📉 S&P 500 Close Price Chart** — Visualizes raw historical data (2022–2024)
-- **📊 Label Distribution** — Shows balance of Up vs Down days
-- **📈 Training Loss & Accuracy Curves** — Tracks model performance across epochs
-- **🔢 Classification Report** — Precision, Recall, F1-score per class
-- **🟦 Confusion Matrix** — Heatmap of true vs predicted labels
-- **📍 Predictions vs Actuals** — Visual comparison on test data
-- **🔮 Next-Day Prediction** — Predicts the upcoming trading day's trend with confidence score
+- **S&P 500 Close Price Chart** — Visualizes raw historical data (2022–2024)
+- **Label Distribution** — Shows balance of Up vs Down days
+- **Training Loss & Accuracy Curves** — Tracks model performance across epochs
+- **Classification Report** — Precision, Recall, F1-score per class
+- **Confusion Matrix** — Heatmap of true vs predicted labels
+- **Predictions vs Actuals** — Visual comparison on test data
+- **Next-Day Prediction** — Predicts the upcoming trading day's trend with confidence score
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 | Technology       | Purpose                          |
 |------------------|----------------------------------|
@@ -123,20 +123,3 @@ The notebook produces the following outputs:
 | yfinance         | Financial data download          |
 | scikit-learn     | Preprocessing & evaluation metrics |
 
----
-
-## ⚠️ Disclaimer
-
-> This project is for **educational purposes only** and is not intended as financial advice. Stock market prediction is inherently uncertain, and model outputs should **not** be used for real-world trading decisions. Always consult a qualified financial advisor before making investment decisions.
-
----
-
-## 📄 License
-
-This project is open source and available for academic and educational use.
-
----
-
-## 👤 Author
-
-Built as a university deep learning project exploring LSTM-based time-series classification on financial data.
